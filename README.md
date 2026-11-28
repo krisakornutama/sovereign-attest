@@ -1,5 +1,11 @@
 # sovereign-attest
 
+> **ซื้อเวอร์ชันพร้อมใช้ / ให้ติดตั้งให้:** โค้ดในเรพนี้เปิดให้อ่านและรันเองได้ฟรี ·
+> เวอร์ชันพร้อมใช้ + ไลเซนส์ออฟไลน์ + บริการติดตั้ง/ย้ายข้อมูล อยู่ที่หน้าเดียว:
+> **[sovereignoriginshop.dpdns.org/buy.html](https://sovereignoriginshop.dpdns.org/buy.html)** — Home $59 · Business $199 · Pro $599
+> (จ่ายครั้งเดียว ไม่มีรายเดือน · คืนเงิน 7 วัน) · ขอใบเสนอราคา/ให้ติดตั้งให้: เปิด issue ด้วยแม่แบบ
+> "ขอใบเสนอราคา / ให้ติดตั้งให้" หรืออ่าน [SUPPORT.md](SUPPORT.md)
+
 Signed receipts and artifact provenance for Sovereign OS. Every claim about an artifact — built, signed off, shipped, revoked — becomes an Ed25519-signed receipt, chained to the previous claim for that artifact. The signing key lives inside [`sovereign-vault`](https://github.com/krisakornutama/sovereign-vault): encrypted at rest, covered by the vault root, and never deleted by garbage collection.
 
 No cloud, no account, no network. An auditor verifies offline from the receipts alone.
